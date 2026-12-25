@@ -71,88 +71,88 @@ The global in-memory database and caching market is estimated at **$8.0B–$10.9
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Redis (`redis/redis`)](https://github.com/redis/redis)** [![GitHub stars](https://img.shields.io/github/stars/redis/redis?style=social&color=white)](https://github.com/redis/redis/stargazers)  
+- **[Redis (`redis/redis`)](https://github.com/redis/redis)** [![GitHub_Stars](https://img.shields.io/github/stars/redis/redis?style=social&color=white)](https://github.com/redis/redis/stargazers)  
   In-memory data structure store used as a distributed, in-memory key-value database, cache, and message broker with optional durability.
 
-- **[Dragonfly (`dragonflydb/dragonfly`)](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+- **[Dragonfly (`dragonflydb/dragonfly`)](https://github.com/dragonflydb/dragonfly)** [![GitHub_Stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
   BSL-1.1 modern multi-threaded, shared-nothing in-memory cache written in C++ drop-in compatible with Redis and Memcached APIs offering up to 25x higher throughput and 30% lower RAM usage.
 
-- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   Apache-2.0 cloud-native high-performance edge and service proxy featuring built-in Redis/Valkey proxying, connection pooling, and consistent-hashing sharding.
 
-- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   BSD-3-Clause Linux Foundation open-source high-performance key-value cache and data-structure store forked from Redis featuring multi-threaded I/O, clustering, and Lua/Wasm scripting.
 
-- **[Caffeine (`ben-manes/caffeine`)](https://github.com/ben-manes/caffeine)** [![GitHub stars](https://img.shields.io/github/stars/ben-manes/caffeine?style=social&color=white)](https://github.com/ben-manes/caffeine/stargazers)  
+- **[Caffeine (`ben-manes/caffeine`)](https://github.com/ben-manes/caffeine)** [![GitHub_Stars](https://img.shields.io/github/stars/ben-manes/caffeine?style=social&color=white)](https://github.com/ben-manes/caffeine/stargazers)  
   Apache-2.0 high-performance, near-optimal in-process caching library for Java/JVM implementing W-TinyLFU eviction, asynchronous loading, and refresh-ahead policies.
 
-- **[Memcached (`memcached/memcached`)](https://github.com/memcached/memcached)** [![GitHub stars](https://img.shields.io/github/stars/memcached/memcached?style=social&color=white)](https://github.com/memcached/memcached/stargazers)  
+- **[Memcached (`memcached/memcached`)](https://github.com/memcached/memcached)** [![GitHub_Stars](https://img.shields.io/github/stars/memcached/memcached?style=social&color=white)](https://github.com/memcached/memcached/stargazers)  
   BSD-3-Clause industry-standard distributed memory object caching system engineered for extreme simplicity, multi-threaded slab allocation, and horizontal web-tier caching.
 
-- **[groupcache (`golang/groupcache`)](https://github.com/golang/groupcache)** [![GitHub stars](https://img.shields.io/github/stars/golang/groupcache?style=social&color=white)](https://github.com/golang/groupcache/stargazers)  
+- **[groupcache (`golang/groupcache`)](https://github.com/golang/groupcache)** [![GitHub_Stars](https://img.shields.io/github/stars/golang/groupcache?style=social&color=white)](https://github.com/golang/groupcache/stargazers)  
   Apache-2.0 distributed caching and cache-filling library written in Go with built-in singleflight thundering-herd protection and peer-to-peer HTTP/protobuf sharding.
 
-- **[KeyDB (`Snapchat/KeyDB`)](https://github.com/Snapchat/KeyDB)** [![GitHub stars](https://img.shields.io/github/stars/Snapchat/KeyDB?style=social&color=white)](https://github.com/Snapchat/KeyDB/stargazers)  
+- **[KeyDB (`Snapchat/KeyDB`)](https://github.com/Snapchat/KeyDB)** [![GitHub_Stars](https://img.shields.io/github/stars/Snapchat/KeyDB?style=social&color=white)](https://github.com/Snapchat/KeyDB/stargazers)  
   BSD-3-Clause multithreaded fork of Redis maintained by Snap Inc. featuring Active-Active multi-master replication, FLASH storage tiering, and sub-millisecond latency.
 
-- **[Twemproxy / nutcracker (`twitter/twemproxy`)](https://github.com/twitter/twemproxy)** [![GitHub stars](https://img.shields.io/github/stars/twitter/twemproxy?style=social&color=white)](https://github.com/twitter/twemproxy/stargazers)  
+- **[Twemproxy / nutcracker (`twitter/twemproxy`)](https://github.com/twitter/twemproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/twitter/twemproxy?style=social&color=white)](https://github.com/twitter/twemproxy/stargazers)  
   Apache-2.0 fast, lightweight proxy for Memcached and Redis protocols reducing open connections to backend caching servers.
 
-- **[Garnet (`microsoft/garnet`)](https://github.com/microsoft/garnet)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
+- **[Garnet (`microsoft/garnet`)](https://github.com/microsoft/garnet)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/garnet?style=social&color=white)](https://github.com/microsoft/garnet/stargazers)  
   MIT-licensed high-performance remote cache-store from Microsoft Research built on Tsavorite supporting Redis RESP protocol, multi-threaded lock-free execution, and tiered RAM/SSD storage.
 
-- **[BigCache (`allegro/bigcache`)](https://github.com/allegro/bigcache)** [![GitHub stars](https://img.shields.io/github/stars/allegro/bigcache?style=social&color=white)](https://github.com/allegro/bigcache/stargazers)  
+- **[BigCache (`allegro/bigcache`)](https://github.com/allegro/bigcache)** [![GitHub_Stars](https://img.shields.io/github/stars/allegro/bigcache?style=social&color=white)](https://github.com/allegro/bigcache/stargazers)  
   Apache-2.0 fast, concurrent, evicting in-memory cache for Go engineered to store gigabytes of entries without triggering Go garbage-collection pauses.
 
-- **[Ristretto (`dgraph-io/ristretto`)](https://github.com/dgraph-io/ristretto)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/ristretto?style=social&color=white)](https://github.com/dgraph-io/ristretto/stargazers)  
+- **[Ristretto (`dgraph-io/ristretto`)](https://github.com/dgraph-io/ristretto)** [![GitHub_Stars](https://img.shields.io/github/stars/dgraph-io/ristretto?style=social&color=white)](https://github.com/dgraph-io/ristretto/stargazers)  
   Apache-2.0 high-performance, contention-free memory-bound Go cache library utilizing Sampled LFU admission and TinyLFU eviction for maximum hit ratios.
 
-- **[Hazelcast Platform (`hazelcast/hazelcast`)](https://github.com/hazelcast/hazelcast)** [![GitHub stars](https://img.shields.io/github/stars/hazelcast/hazelcast?style=social&color=white)](https://github.com/hazelcast/hazelcast/stargazers)  
+- **[Hazelcast Platform (`hazelcast/hazelcast`)](https://github.com/hazelcast/hazelcast)** [![GitHub_Stars](https://img.shields.io/github/stars/hazelcast/hazelcast?style=social&color=white)](https://github.com/hazelcast/hazelcast/stargazers)  
   Apache-2.0 distributed in-memory data grid (IMDG) providing partitioned maps, near-cache invalidation, distributed locks, and compute-over-cache APIs.
 
-- **[node-lru-cache (`isaacs/node-lru-cache`)](https://github.com/isaacs/node-lru-cache)** [![GitHub stars](https://img.shields.io/github/stars/isaacs/node-lru-cache?style=social&color=white)](https://github.com/isaacs/node-lru-cache/stargazers)  
+- **[node-lru-cache (`isaacs/node-lru-cache`)](https://github.com/isaacs/node-lru-cache)** [![GitHub_Stars](https://img.shields.io/github/stars/isaacs/node-lru-cache?style=social&color=white)](https://github.com/isaacs/node-lru-cache/stargazers)  
   ISC-licensed high-speed in-memory LRU/TTL cache library for Node.js and TypeScript backends.
 
-- **[FreeCache (`coocood/freecache`)](https://github.com/coocood/freecache)** [![GitHub stars](https://img.shields.io/github/stars/coocood/freecache?style=social&color=white)](https://github.com/coocood/freecache/stargazers)  
+- **[FreeCache (`coocood/freecache`)](https://github.com/coocood/freecache)** [![GitHub_Stars](https://img.shields.io/github/stars/coocood/freecache?style=social&color=white)](https://github.com/coocood/freecache/stargazers)  
   MIT-licensed zero-GC-overhead in-memory cache library for Go capable of storing hundreds of millions of objects in RAM.
 
-- **[Redka (`nalgeon/redka`)](https://github.com/nalgeon/redka)** [![GitHub stars](https://img.shields.io/github/stars/nalgeon/redka?style=social&color=white)](https://github.com/nalgeon/redka/stargazers)  
+- **[Redka (`nalgeon/redka`)](https://github.com/nalgeon/redka)** [![GitHub_Stars](https://img.shields.io/github/stars/nalgeon/redka?style=social&color=white)](https://github.com/nalgeon/redka/stargazers)  
   BSD-3-Clause lightweight Redis-compatible in-memory and disk-backed cache built in Go on top of SQLite.
 
-- **[Apache Kvrocks (`apache/kvrocks`)](https://github.com/apache/kvrocks)** [![GitHub stars](https://img.shields.io/github/stars/apache/kvrocks?style=social&color=white)](https://github.com/apache/kvrocks/stargazers)  
+- **[Apache Kvrocks (`apache/kvrocks`)](https://github.com/apache/kvrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kvrocks?style=social&color=white)](https://github.com/apache/kvrocks/stargazers)  
   Apache-2.0 distributed key-value datastore compatible with the Redis protocol using RocksDB to cache datasets larger than physical RAM while maintaining low latency.
 
-- **[Varnish Cache (`varnishcache/varnish-cache`)](https://github.com/varnishcache/varnish-cache)** [![GitHub stars](https://img.shields.io/github/stars/varnishcache/varnish-cache?style=social&color=white)](https://github.com/varnishcache/varnish-cache/stargazers)  
+- **[Varnish Cache (`varnishcache/varnish-cache`)](https://github.com/varnishcache/varnish-cache)** [![GitHub_Stars](https://img.shields.io/github/stars/varnishcache/varnish-cache?style=social&color=white)](https://github.com/varnishcache/varnish-cache/stargazers)  
   BSD-2-Clause ultra-fast HTTP reverse-proxy accelerator storing rendered web pages and API responses in virtual memory using programmable VCL (Varnish Configuration Language).
 
-- **[FusionCache (`ZiggyCreatures/FusionCache`)](https://github.com/ZiggyCreatures/FusionCache)** [![GitHub stars](https://img.shields.io/github/stars/ZiggyCreatures/FusionCache?style=social&color=white)](https://github.com/ZiggyCreatures/FusionCache/stargazers)  
+- **[FusionCache (`ZiggyCreatures/FusionCache`)](https://github.com/ZiggyCreatures/FusionCache)** [![GitHub_Stars](https://img.shields.io/github/stars/ZiggyCreatures/FusionCache?style=social&color=white)](https://github.com/ZiggyCreatures/FusionCache/stargazers)  
   MIT-licensed easy-to-use, high-performance hybrid cache for .NET uniting local L1 memory caching with distributed L2 Redis/Valkey backplanes, fail-safe fallbacks, and stampede protection.
 
-- **[cachetools (`tkem/cachetools`)](https://github.com/tkem/cachetools)** [![GitHub stars](https://img.shields.io/github/stars/tkem/cachetools?style=social&color=white)](https://github.com/tkem/cachetools/stargazers)  
+- **[cachetools (`tkem/cachetools`)](https://github.com/tkem/cachetools)** [![GitHub_Stars](https://img.shields.io/github/stars/tkem/cachetools?style=social&color=white)](https://github.com/tkem/cachetools/stargazers)  
   MIT-licensed extensible Python in-memory caching library providing `@cached` decorators and LRU/LFU/TTL/RRCache algorithms.
 
-- **[Moka (`moka-rs/moka`)](https://github.com/moka-rs/moka)** [![GitHub stars](https://img.shields.io/github/stars/moka-rs/moka?style=social&color=white)](https://github.com/moka-rs/moka/stargazers)  
+- **[Moka (`moka-rs/moka`)](https://github.com/moka-rs/moka)** [![GitHub_Stars](https://img.shields.io/github/stars/moka-rs/moka?style=social&color=white)](https://github.com/moka-rs/moka/stargazers)  
   MIT / Apache-2.0 fast, concurrent in-process memory cache library for Rust inspired by Caffeine featuring TinyLFU admission/eviction, time-to-live (TTL), and time-to-idle (TTI) expiration.
 
-- **[Otter (`maypok86/otter`)](https://github.com/maypok86/otter)** [![GitHub stars](https://img.shields.io/github/stars/maypok86/otter?style=social&color=white)](https://github.com/maypok86/otter/stargazers)  
+- **[Otter (`maypok86/otter`)](https://github.com/maypok86/otter)** [![GitHub_Stars](https://img.shields.io/github/stars/maypok86/otter?style=social&color=white)](https://github.com/maypok86/otter/stargazers)  
   Apache-2.0 lock-free, S3-FIFO/W-TinyLFU high-performance in-memory cache library for Go applications.
 
-- **[Apache Geode (`apache/geode`)](https://github.com/apache/geode)** [![GitHub stars](https://img.shields.io/github/stars/apache/geode?style=social&color=white)](https://github.com/apache/geode/stargazers)  
+- **[Apache Geode (`apache/geode`)](https://github.com/apache/geode)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/geode?style=social&color=white)](https://github.com/apache/geode/stargazers)  
   Apache-2.0 distributed in-memory data management platform providing low-latency, high-concurrency, and consistent caching across clustered nodes.
 
-- **[Ehcache 3 (`ehcache/ehcache3`)](https://github.com/ehcache/ehcache3)** [![GitHub stars](https://img.shields.io/github/stars/ehcache/ehcache3?style=social&color=white)](https://github.com/ehcache/ehcache3/stargazers)  
+- **[Ehcache 3 (`ehcache/ehcache3`)](https://github.com/ehcache/ehcache3)** [![GitHub_Stars](https://img.shields.io/github/stars/ehcache/ehcache3?style=social&color=white)](https://github.com/ehcache/ehcache3/stargazers)  
   Apache-2.0 widely adopted Java JSR-107 (JCache) compliant caching library supporting tiered off-heap and disk storage.
 
-- **[aiocache (`aio-libs/aiocache`)](https://github.com/aio-libs/aiocache)** [![GitHub stars](https://img.shields.io/github/stars/aio-libs/aiocache?style=social&color=white)](https://github.com/aio-libs/aiocache/stargazers)  
+- **[aiocache (`aio-libs/aiocache`)](https://github.com/aio-libs/aiocache)** [![GitHub_Stars](https://img.shields.io/github/stars/aio-libs/aiocache?style=social&color=white)](https://github.com/aio-libs/aiocache/stargazers)  
   BSD-3-Clause async Python caching library offering unified backends for in-memory, Valkey/Redis, and Memcached.
 
-- **[Souin (`darkweak/souin`)](https://github.com/darkweak/souin)** [![GitHub stars](https://img.shields.io/github/stars/darkweak/souin?style=social&color=white)](https://github.com/darkweak/souin/stargazers)  
+- **[Souin (`darkweak/souin`)](https://github.com/darkweak/souin)** [![GitHub_Stars](https://img.shields.io/github/stars/darkweak/souin?style=social&color=white)](https://github.com/darkweak/souin/stargazers)  
   MIT-licensed RFC-compliant HTTP cache middleware supporting Caddy, Traefik, NGINX, and Envoy backed by Badger, Otter, or Valkey.
 
-- **[Cache2k (`cache2k/cache2k`)](https://github.com/cache2k/cache2k)** [![GitHub stars](https://img.shields.io/github/stars/cache2k/cache2k?style=social&color=white)](https://github.com/cache2k/cache2k/stargazers)  
+- **[Cache2k (`cache2k/cache2k`)](https://github.com/cache2k/cache2k)** [![GitHub_Stars](https://img.shields.io/github/stars/cache2k/cache2k?style=social&color=white)](https://github.com/cache2k/cache2k/stargazers)  
   Apache-2.0 ultra-low-latency in-process Java caching library featuring lock-free non-blocking reads and smart eviction.
 
-- **[Apache Ignite (`apache/ignite-3`)](https://github.com/apache/ignite-3)** [![GitHub stars](https://img.shields.io/github/stars/apache/ignite-3?style=social&color=white)](https://github.com/apache/ignite-3/stargazers)  
+- **[Apache Ignite (`apache/ignite-3`)](https://github.com/apache/ignite-3)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ignite-3?style=social&color=white)](https://github.com/apache/ignite-3/stargazers)  
   Apache-2.0 distributed memory-centric database and caching platform offering ACID SQL transactions, colocated compute, and persistent memory tiers.
 
 ## ⭐ Star History
